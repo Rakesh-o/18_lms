@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/auth/login/route": "/api/auth/login",
+  "/dashboard/page": "/dashboard",
+  "/favicon.ico/route": "/favicon.ico",
+  "/lease-records/page": "/lease-records",
+  "/page": "/",
+  "/payments/page": "/payments",
+  "/plots/page": "/plots",
+  "/register/page": "/register",
+  "/reports/page": "/reports",
+  "/settings/page": "/settings",
+  "/users/page": "/users"
+}

@@ -1,0 +1,15 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/lease-records/page": "app/lease-records/page.js",
+  "/page": "app/page.js",
+  "/payments/page": "app/payments/page.js",
+  "/plots/page": "app/plots/page.js",
+  "/register/page": "app/register/page.js",
+  "/reports/page": "app/reports/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/users/page": "app/users/page.js"
+}
